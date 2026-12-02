@@ -29,7 +29,7 @@ All three instructions use the standard 32-bit R-type format with `rs2 = 5'b0000
 ## Hardware Architecture
 
 - **Logarithmic `PCNT` Adder Tree:** A 5-level balanced parallel reduction tree (`16 -> 8 -> 4 -> 2 -> 1`) achieving $O(\log_2 N)$ combinational depth instead of a 32-stage ripple adder chain.
-- **Shared Binary-Search Leading-Zero Counter (`CLZ` & `CTZ`):** Exploits the identity $\text{CTZ}(x) = \text{CLZ}(\text{bit\_reverse}(x))$. Zero-gate wire reversal feeds a single shared 5-stage binary-search LZC (`16 -> 8 -> 4 -> 2 -> 1`), cutting zero-counting area roughly in half.
+- **Shared Binary-Search Leading-Zero Counter (`CLZ` & `CTZ`):** Exploits the identity $\text{CTZ}(x) = \text{CLZ}(\text{bit\\_reverse}(x))$. Zero-gate wire reversal feeds a single shared 5-stage binary-search LZC (`16 -> 8 -> 4 -> 2 -> 1`), cutting zero-counting area roughly in half.
 - **Single-Cycle RV32I Integration:** Parameterized via `ENABLE_BITMANIP` (`0` = Baseline RV32I, `1` = Extended RV32I). `custom_bitmanip` executes in parallel with the main ALU on `rd1` and writes back through a 4:1 multiplexer (`wb_sel = 2'b11`) in a single clock cycle.
 
 ---
@@ -57,3 +57,4 @@ RISC-V-Custom-Extension/
 ├── docs/                          # Waveforms, technical report PDF, slides
 ├── Makefile                       # Automated build, simulation, and synthesis flow
 └── README.md
+```
