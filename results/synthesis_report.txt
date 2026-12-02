@@ -1,0 +1,928 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.67+post (git sha1 22c15a7ecd53437f18f67c72572bd693f78357ca, GNU /usr/bin/g++ 16.1.1)
+
+-- Running command `read_verilog rtl/custom_bitmanip.v; hierarchy -check -top custom_bitmanip;           synth -top custom_bitmanip;           abc -g cmos2; opt_clean;           stat; ltp' --
+
+1. Executing Verilog-2005 frontend: rtl/custom_bitmanip.v
+Parsing Verilog input from `rtl/custom_bitmanip.v' to AST representation.
+Generating RTLIL representation for module `\custom_bitmanip'.
+Successfully finished Verilog frontend.
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1. Analyzing design hierarchy..
+Top module:  \custom_bitmanip
+
+2.2. Analyzing design hierarchy..
+Top module:  \custom_bitmanip
+Removed 0 unused modules.
+
+3. Executing SYNTH pass.
+
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1.1. Analyzing design hierarchy..
+Top module:  \custom_bitmanip
+
+3.1.2. Analyzing design hierarchy..
+Top module:  \custom_bitmanip
+Removed 0 unused modules.
+
+3.2. Executing PROC pass (convert processes to netlists).
+
+3.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $proc$rtl/custom_bitmanip.v:75$19 in module custom_bitmanip.
+Removed a total of 0 dead cases.
+
+3.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 31 assignments to connections.
+
+3.2.4. Executing PROC_INIT pass (extract init attributes).
+
+3.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+3.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~1 debug messages>
+
+3.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:30$78'.
+Creating decoders for process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:30$76'.
+Creating decoders for process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:27$74'.
+Creating decoders for process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:27$72'.
+Creating decoders for process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:27$70'.
+Creating decoders for process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:27$68'.
+Creating decoders for process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:24$66'.
+Creating decoders for process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:24$64'.
+Creating decoders for process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:24$62'.
+Creating decoders for process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:24$60'.
+Creating decoders for process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:24$58'.
+Creating decoders for process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:24$56'.
+Creating decoders for process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:24$54'.
+Creating decoders for process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:24$52'.
+Creating decoders for process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:21$50'.
+Creating decoders for process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:21$48'.
+Creating decoders for process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:21$46'.
+Creating decoders for process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:21$44'.
+Creating decoders for process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:21$42'.
+Creating decoders for process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:21$40'.
+Creating decoders for process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:21$38'.
+Creating decoders for process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:21$36'.
+Creating decoders for process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:21$34'.
+Creating decoders for process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:21$32'.
+Creating decoders for process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:21$30'.
+Creating decoders for process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:21$28'.
+Creating decoders for process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:21$26'.
+Creating decoders for process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:21$24'.
+Creating decoders for process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:21$22'.
+Creating decoders for process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:21$20'.
+Creating decoders for process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:75$19'.
+     1/1: $1\result[31:0]
+
+3.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\custom_bitmanip.\s4[1]' from process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:30$78'.
+No latch inferred for signal `\custom_bitmanip.\s4[0]' from process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:30$76'.
+No latch inferred for signal `\custom_bitmanip.\s3[3]' from process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:27$74'.
+No latch inferred for signal `\custom_bitmanip.\s3[2]' from process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:27$72'.
+No latch inferred for signal `\custom_bitmanip.\s3[1]' from process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:27$70'.
+No latch inferred for signal `\custom_bitmanip.\s3[0]' from process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:27$68'.
+No latch inferred for signal `\custom_bitmanip.\s2[7]' from process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:24$66'.
+No latch inferred for signal `\custom_bitmanip.\s2[6]' from process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:24$64'.
+No latch inferred for signal `\custom_bitmanip.\s2[5]' from process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:24$62'.
+No latch inferred for signal `\custom_bitmanip.\s2[4]' from process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:24$60'.
+No latch inferred for signal `\custom_bitmanip.\s2[3]' from process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:24$58'.
+No latch inferred for signal `\custom_bitmanip.\s2[2]' from process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:24$56'.
+No latch inferred for signal `\custom_bitmanip.\s2[1]' from process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:24$54'.
+No latch inferred for signal `\custom_bitmanip.\s2[0]' from process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:24$52'.
+No latch inferred for signal `\custom_bitmanip.\s1[15]' from process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:21$50'.
+No latch inferred for signal `\custom_bitmanip.\s1[14]' from process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:21$48'.
+No latch inferred for signal `\custom_bitmanip.\s1[13]' from process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:21$46'.
+No latch inferred for signal `\custom_bitmanip.\s1[12]' from process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:21$44'.
+No latch inferred for signal `\custom_bitmanip.\s1[11]' from process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:21$42'.
+No latch inferred for signal `\custom_bitmanip.\s1[10]' from process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:21$40'.
+No latch inferred for signal `\custom_bitmanip.\s1[9]' from process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:21$38'.
+No latch inferred for signal `\custom_bitmanip.\s1[8]' from process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:21$36'.
+No latch inferred for signal `\custom_bitmanip.\s1[7]' from process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:21$34'.
+No latch inferred for signal `\custom_bitmanip.\s1[6]' from process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:21$32'.
+No latch inferred for signal `\custom_bitmanip.\s1[5]' from process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:21$30'.
+No latch inferred for signal `\custom_bitmanip.\s1[4]' from process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:21$28'.
+No latch inferred for signal `\custom_bitmanip.\s1[3]' from process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:21$26'.
+No latch inferred for signal `\custom_bitmanip.\s1[2]' from process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:21$24'.
+No latch inferred for signal `\custom_bitmanip.\s1[1]' from process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:21$22'.
+No latch inferred for signal `\custom_bitmanip.\s1[0]' from process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:21$20'.
+No latch inferred for signal `\custom_bitmanip.\result' from process `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:75$19'.
+
+3.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+3.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `custom_bitmanip.$proc$rtl/custom_bitmanip.v:30$78'.
+Removing empty process `custom_bitmanip.$proc$rtl/custom_bitmanip.v:30$76'.
+Removing empty process `custom_bitmanip.$proc$rtl/custom_bitmanip.v:27$74'.
+Removing empty process `custom_bitmanip.$proc$rtl/custom_bitmanip.v:27$72'.
+Removing empty process `custom_bitmanip.$proc$rtl/custom_bitmanip.v:27$70'.
+Removing empty process `custom_bitmanip.$proc$rtl/custom_bitmanip.v:27$68'.
+Removing empty process `custom_bitmanip.$proc$rtl/custom_bitmanip.v:24$66'.
+Removing empty process `custom_bitmanip.$proc$rtl/custom_bitmanip.v:24$64'.
+Removing empty process `custom_bitmanip.$proc$rtl/custom_bitmanip.v:24$62'.
+Removing empty process `custom_bitmanip.$proc$rtl/custom_bitmanip.v:24$60'.
+Removing empty process `custom_bitmanip.$proc$rtl/custom_bitmanip.v:24$58'.
+Removing empty process `custom_bitmanip.$proc$rtl/custom_bitmanip.v:24$56'.
+Removing empty process `custom_bitmanip.$proc$rtl/custom_bitmanip.v:24$54'.
+Removing empty process `custom_bitmanip.$proc$rtl/custom_bitmanip.v:24$52'.
+Removing empty process `custom_bitmanip.$proc$rtl/custom_bitmanip.v:21$50'.
+Removing empty process `custom_bitmanip.$proc$rtl/custom_bitmanip.v:21$48'.
+Removing empty process `custom_bitmanip.$proc$rtl/custom_bitmanip.v:21$46'.
+Removing empty process `custom_bitmanip.$proc$rtl/custom_bitmanip.v:21$44'.
+Removing empty process `custom_bitmanip.$proc$rtl/custom_bitmanip.v:21$42'.
+Removing empty process `custom_bitmanip.$proc$rtl/custom_bitmanip.v:21$40'.
+Removing empty process `custom_bitmanip.$proc$rtl/custom_bitmanip.v:21$38'.
+Removing empty process `custom_bitmanip.$proc$rtl/custom_bitmanip.v:21$36'.
+Removing empty process `custom_bitmanip.$proc$rtl/custom_bitmanip.v:21$34'.
+Removing empty process `custom_bitmanip.$proc$rtl/custom_bitmanip.v:21$32'.
+Removing empty process `custom_bitmanip.$proc$rtl/custom_bitmanip.v:21$30'.
+Removing empty process `custom_bitmanip.$proc$rtl/custom_bitmanip.v:21$28'.
+Removing empty process `custom_bitmanip.$proc$rtl/custom_bitmanip.v:21$26'.
+Removing empty process `custom_bitmanip.$proc$rtl/custom_bitmanip.v:21$24'.
+Removing empty process `custom_bitmanip.$proc$rtl/custom_bitmanip.v:21$22'.
+Removing empty process `custom_bitmanip.$proc$rtl/custom_bitmanip.v:21$20'.
+Found and cleaned up 1 empty switch in `\custom_bitmanip.$proc$rtl/custom_bitmanip.v:75$19'.
+Removing empty process `custom_bitmanip.$proc$rtl/custom_bitmanip.v:75$19'.
+Cleaned up 1 empty switch.
+
+3.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module custom_bitmanip.
+<suppressed ~6 debug messages>
+
+3.3. Executing OPT_EXPR pass (perform const folding).
+Optimizing module custom_bitmanip.
+
+3.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \custom_bitmanip..
+Removed 0 unused cells and 75 unused wires.
+<suppressed ~1 debug messages>
+
+3.5. Executing CHECK pass (checking for obvious problems).
+Checking module custom_bitmanip...
+Found and reported 0 problems.
+
+3.6. Executing OPT pass (performing simple optimizations).
+
+3.6.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module custom_bitmanip.
+
+3.6.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\custom_bitmanip'.
+Computing hashes of 52 cells of `\custom_bitmanip'.
+Finding duplicate cells in `\custom_bitmanip'.
+Computing hashes of 51 cells of `\custom_bitmanip'.
+Finding duplicate cells in `\custom_bitmanip'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+3.6.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \custom_bitmanip..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~14 debug messages>
+
+3.6.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \custom_bitmanip.
+    New ctrl vector for $pmux cell $procmux$81: { $auto$opt_reduce.cc:137:opt_pmux$86 $procmux$84_CMP }
+  Optimizing cells in module \custom_bitmanip.
+Performed a total of 1 changes.
+
+3.6.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\custom_bitmanip'.
+Computing hashes of 52 cells of `\custom_bitmanip'.
+Finding duplicate cells in `\custom_bitmanip'.
+Removed a total of 0 cells.
+
+3.6.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.6.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \custom_bitmanip..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+
+3.6.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module custom_bitmanip.
+
+3.6.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.6.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \custom_bitmanip..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~13 debug messages>
+
+3.6.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \custom_bitmanip.
+Performed a total of 0 changes.
+
+3.6.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\custom_bitmanip'.
+Computing hashes of 52 cells of `\custom_bitmanip'.
+Finding duplicate cells in `\custom_bitmanip'.
+Removed a total of 0 cells.
+
+3.6.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.6.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \custom_bitmanip..
+
+3.6.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module custom_bitmanip.
+
+3.6.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.7. Executing FSM pass (extract and optimize FSM).
+
+3.7.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+3.7.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+3.7.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.7.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \custom_bitmanip..
+
+3.7.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.7.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+3.7.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+3.7.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+3.8. Executing OPT pass (performing simple optimizations).
+
+3.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module custom_bitmanip.
+
+3.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\custom_bitmanip'.
+Computing hashes of 52 cells of `\custom_bitmanip'.
+Finding duplicate cells in `\custom_bitmanip'.
+Removed a total of 0 cells.
+
+3.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \custom_bitmanip..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~13 debug messages>
+
+3.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \custom_bitmanip.
+Performed a total of 0 changes.
+
+3.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\custom_bitmanip'.
+Computing hashes of 52 cells of `\custom_bitmanip'.
+Finding duplicate cells in `\custom_bitmanip'.
+Removed a total of 0 cells.
+
+3.8.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.8.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \custom_bitmanip..
+
+3.8.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module custom_bitmanip.
+
+3.8.9. Finished fast OPT passes. (There is nothing left to do.)
+
+3.9. Executing WREDUCE pass (reducing word size of cells).
+Removed top 1 bits (of 6) from port A of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:34$1 ($add).
+Removed top 1 bits (of 6) from port B of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:34$1 ($add).
+Removed top 1 bits (of 2) from port A of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:21$21 ($add).
+Removed top 1 bits (of 2) from port B of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:21$21 ($add).
+Removed top 1 bits (of 2) from port A of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:21$23 ($add).
+Removed top 1 bits (of 2) from port B of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:21$23 ($add).
+Removed top 1 bits (of 2) from port A of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:21$25 ($add).
+Removed top 1 bits (of 2) from port B of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:21$25 ($add).
+Removed top 1 bits (of 2) from port A of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:21$27 ($add).
+Removed top 1 bits (of 2) from port B of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:21$27 ($add).
+Removed top 1 bits (of 2) from port A of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:21$29 ($add).
+Removed top 1 bits (of 2) from port B of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:21$29 ($add).
+Removed top 1 bits (of 2) from port A of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:21$31 ($add).
+Removed top 1 bits (of 2) from port B of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:21$31 ($add).
+Removed top 1 bits (of 2) from port A of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:21$33 ($add).
+Removed top 1 bits (of 2) from port B of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:21$33 ($add).
+Removed top 1 bits (of 2) from port A of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:21$35 ($add).
+Removed top 1 bits (of 2) from port B of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:21$35 ($add).
+Removed top 1 bits (of 2) from port A of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:21$37 ($add).
+Removed top 1 bits (of 2) from port B of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:21$37 ($add).
+Removed top 1 bits (of 2) from port A of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:21$39 ($add).
+Removed top 1 bits (of 2) from port B of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:21$39 ($add).
+Removed top 1 bits (of 2) from port A of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:21$41 ($add).
+Removed top 1 bits (of 2) from port B of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:21$41 ($add).
+Removed top 1 bits (of 2) from port A of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:21$43 ($add).
+Removed top 1 bits (of 2) from port B of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:21$43 ($add).
+Removed top 1 bits (of 2) from port A of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:21$45 ($add).
+Removed top 1 bits (of 2) from port B of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:21$45 ($add).
+Removed top 1 bits (of 2) from port A of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:21$47 ($add).
+Removed top 1 bits (of 2) from port B of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:21$47 ($add).
+Removed top 1 bits (of 2) from port A of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:21$49 ($add).
+Removed top 1 bits (of 2) from port B of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:21$49 ($add).
+Removed top 1 bits (of 2) from port A of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:21$51 ($add).
+Removed top 1 bits (of 2) from port B of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:21$51 ($add).
+Removed top 1 bits (of 3) from port A of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:24$53 ($add).
+Removed top 1 bits (of 3) from port B of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:24$53 ($add).
+Removed top 1 bits (of 3) from port A of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:24$55 ($add).
+Removed top 1 bits (of 3) from port B of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:24$55 ($add).
+Removed top 1 bits (of 3) from port A of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:24$57 ($add).
+Removed top 1 bits (of 3) from port B of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:24$57 ($add).
+Removed top 1 bits (of 3) from port A of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:24$59 ($add).
+Removed top 1 bits (of 3) from port B of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:24$59 ($add).
+Removed top 1 bits (of 3) from port A of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:24$61 ($add).
+Removed top 1 bits (of 3) from port B of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:24$61 ($add).
+Removed top 1 bits (of 3) from port A of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:24$63 ($add).
+Removed top 1 bits (of 3) from port B of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:24$63 ($add).
+Removed top 1 bits (of 3) from port A of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:24$65 ($add).
+Removed top 1 bits (of 3) from port B of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:24$65 ($add).
+Removed top 1 bits (of 3) from port A of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:24$67 ($add).
+Removed top 1 bits (of 3) from port B of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:24$67 ($add).
+Removed top 1 bits (of 4) from port A of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:27$69 ($add).
+Removed top 1 bits (of 4) from port B of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:27$69 ($add).
+Removed top 1 bits (of 4) from port A of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:27$71 ($add).
+Removed top 1 bits (of 4) from port B of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:27$71 ($add).
+Removed top 1 bits (of 4) from port A of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:27$73 ($add).
+Removed top 1 bits (of 4) from port B of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:27$73 ($add).
+Removed top 1 bits (of 4) from port A of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:27$75 ($add).
+Removed top 1 bits (of 4) from port B of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:27$75 ($add).
+Removed top 1 bits (of 5) from port A of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:30$77 ($add).
+Removed top 1 bits (of 5) from port B of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:30$77 ($add).
+Removed top 1 bits (of 5) from port A of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:30$79 ($add).
+Removed top 1 bits (of 5) from port B of cell custom_bitmanip.$add$rtl/custom_bitmanip.v:30$79 ($add).
+Removed top 1 bits (of 3) from port B of cell custom_bitmanip.$procmux$82_CMP0 ($eq).
+Removed top 26 bits (of 32) from mux cell custom_bitmanip.$procmux$81 ($pmux).
+Removed top 2 bits (of 3) from port B of cell custom_bitmanip.$procmux$83_CMP0 ($eq).
+
+3.10. Executing PEEPOPT pass (run peephole optimizers).
+
+3.11. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \custom_bitmanip..
+
+3.12. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module custom_bitmanip:
+  creating $macc model for $add$rtl/custom_bitmanip.v:30$79 ($add).
+  creating $macc model for $add$rtl/custom_bitmanip.v:30$77 ($add).
+  creating $macc model for $add$rtl/custom_bitmanip.v:27$75 ($add).
+  creating $macc model for $add$rtl/custom_bitmanip.v:27$73 ($add).
+  creating $macc model for $add$rtl/custom_bitmanip.v:27$71 ($add).
+  creating $macc model for $add$rtl/custom_bitmanip.v:27$69 ($add).
+  creating $macc model for $add$rtl/custom_bitmanip.v:24$67 ($add).
+  creating $macc model for $add$rtl/custom_bitmanip.v:24$65 ($add).
+  creating $macc model for $add$rtl/custom_bitmanip.v:24$63 ($add).
+  creating $macc model for $add$rtl/custom_bitmanip.v:24$61 ($add).
+  creating $macc model for $add$rtl/custom_bitmanip.v:24$59 ($add).
+  creating $macc model for $add$rtl/custom_bitmanip.v:24$57 ($add).
+  creating $macc model for $add$rtl/custom_bitmanip.v:24$55 ($add).
+  creating $macc model for $add$rtl/custom_bitmanip.v:24$53 ($add).
+  creating $macc model for $add$rtl/custom_bitmanip.v:21$51 ($add).
+  creating $macc model for $add$rtl/custom_bitmanip.v:21$49 ($add).
+  creating $macc model for $add$rtl/custom_bitmanip.v:21$47 ($add).
+  creating $macc model for $add$rtl/custom_bitmanip.v:21$45 ($add).
+  creating $macc model for $add$rtl/custom_bitmanip.v:21$43 ($add).
+  creating $macc model for $add$rtl/custom_bitmanip.v:21$41 ($add).
+  creating $macc model for $add$rtl/custom_bitmanip.v:21$39 ($add).
+  creating $macc model for $add$rtl/custom_bitmanip.v:21$37 ($add).
+  creating $macc model for $add$rtl/custom_bitmanip.v:21$35 ($add).
+  creating $macc model for $add$rtl/custom_bitmanip.v:21$33 ($add).
+  creating $macc model for $add$rtl/custom_bitmanip.v:21$31 ($add).
+  creating $macc model for $add$rtl/custom_bitmanip.v:21$29 ($add).
+  creating $macc model for $add$rtl/custom_bitmanip.v:21$27 ($add).
+  creating $macc model for $add$rtl/custom_bitmanip.v:21$25 ($add).
+  creating $macc model for $add$rtl/custom_bitmanip.v:21$23 ($add).
+  creating $macc model for $add$rtl/custom_bitmanip.v:21$21 ($add).
+  creating $macc model for $add$rtl/custom_bitmanip.v:34$1 ($add).
+  merging $macc model for $add$rtl/custom_bitmanip.v:30$77 into $add$rtl/custom_bitmanip.v:34$1.
+  merging $macc model for $add$rtl/custom_bitmanip.v:27$69 into $add$rtl/custom_bitmanip.v:34$1.
+  merging $macc model for $add$rtl/custom_bitmanip.v:24$53 into $add$rtl/custom_bitmanip.v:34$1.
+  merging $macc model for $add$rtl/custom_bitmanip.v:21$21 into $add$rtl/custom_bitmanip.v:34$1.
+  merging $macc model for $add$rtl/custom_bitmanip.v:30$79 into $add$rtl/custom_bitmanip.v:34$1.
+  merging $macc model for $add$rtl/custom_bitmanip.v:27$73 into $add$rtl/custom_bitmanip.v:34$1.
+  merging $macc model for $add$rtl/custom_bitmanip.v:24$61 into $add$rtl/custom_bitmanip.v:34$1.
+  merging $macc model for $add$rtl/custom_bitmanip.v:21$37 into $add$rtl/custom_bitmanip.v:34$1.
+  merging $macc model for $add$rtl/custom_bitmanip.v:27$71 into $add$rtl/custom_bitmanip.v:34$1.
+  merging $macc model for $add$rtl/custom_bitmanip.v:24$57 into $add$rtl/custom_bitmanip.v:34$1.
+  merging $macc model for $add$rtl/custom_bitmanip.v:21$29 into $add$rtl/custom_bitmanip.v:34$1.
+  merging $macc model for $add$rtl/custom_bitmanip.v:24$55 into $add$rtl/custom_bitmanip.v:34$1.
+  merging $macc model for $add$rtl/custom_bitmanip.v:21$25 into $add$rtl/custom_bitmanip.v:34$1.
+  merging $macc model for $add$rtl/custom_bitmanip.v:21$23 into $add$rtl/custom_bitmanip.v:34$1.
+  merging $macc model for $add$rtl/custom_bitmanip.v:27$75 into $add$rtl/custom_bitmanip.v:34$1.
+  merging $macc model for $add$rtl/custom_bitmanip.v:24$65 into $add$rtl/custom_bitmanip.v:34$1.
+  merging $macc model for $add$rtl/custom_bitmanip.v:21$45 into $add$rtl/custom_bitmanip.v:34$1.
+  merging $macc model for $add$rtl/custom_bitmanip.v:24$63 into $add$rtl/custom_bitmanip.v:34$1.
+  merging $macc model for $add$rtl/custom_bitmanip.v:21$41 into $add$rtl/custom_bitmanip.v:34$1.
+  merging $macc model for $add$rtl/custom_bitmanip.v:21$39 into $add$rtl/custom_bitmanip.v:34$1.
+  merging $macc model for $add$rtl/custom_bitmanip.v:24$59 into $add$rtl/custom_bitmanip.v:34$1.
+  merging $macc model for $add$rtl/custom_bitmanip.v:21$33 into $add$rtl/custom_bitmanip.v:34$1.
+  merging $macc model for $add$rtl/custom_bitmanip.v:21$31 into $add$rtl/custom_bitmanip.v:34$1.
+  merging $macc model for $add$rtl/custom_bitmanip.v:21$27 into $add$rtl/custom_bitmanip.v:34$1.
+  merging $macc model for $add$rtl/custom_bitmanip.v:24$67 into $add$rtl/custom_bitmanip.v:34$1.
+  merging $macc model for $add$rtl/custom_bitmanip.v:21$49 into $add$rtl/custom_bitmanip.v:34$1.
+  merging $macc model for $add$rtl/custom_bitmanip.v:21$47 into $add$rtl/custom_bitmanip.v:34$1.
+  merging $macc model for $add$rtl/custom_bitmanip.v:21$43 into $add$rtl/custom_bitmanip.v:34$1.
+  merging $macc model for $add$rtl/custom_bitmanip.v:21$35 into $add$rtl/custom_bitmanip.v:34$1.
+  merging $macc model for $add$rtl/custom_bitmanip.v:21$51 into $add$rtl/custom_bitmanip.v:34$1.
+  creating $macc cell for $add$rtl/custom_bitmanip.v:34$1: $auto$alumacc.cc:382:replace_macc$87
+  created 0 $alu and 1 $macc cells.
+
+3.13. Executing SHARE pass (SAT-based resource sharing).
+
+3.14. Executing OPT pass (performing simple optimizations).
+
+3.14.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module custom_bitmanip.
+
+3.14.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\custom_bitmanip'.
+Computing hashes of 52 cells of `\custom_bitmanip'.
+Finding duplicate cells in `\custom_bitmanip'.
+Removed a total of 0 cells.
+
+3.14.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \custom_bitmanip..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~13 debug messages>
+
+3.14.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \custom_bitmanip.
+Performed a total of 0 changes.
+
+3.14.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\custom_bitmanip'.
+Computing hashes of 52 cells of `\custom_bitmanip'.
+Finding duplicate cells in `\custom_bitmanip'.
+Removed a total of 0 cells.
+
+3.14.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.14.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \custom_bitmanip..
+Removed 30 unused cells and 30 unused wires.
+<suppressed ~60 debug messages>
+
+3.14.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module custom_bitmanip.
+
+3.14.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.14.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \custom_bitmanip..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~13 debug messages>
+
+3.14.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \custom_bitmanip.
+Performed a total of 0 changes.
+
+3.14.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\custom_bitmanip'.
+Computing hashes of 22 cells of `\custom_bitmanip'.
+Finding duplicate cells in `\custom_bitmanip'.
+Removed a total of 0 cells.
+
+3.14.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.14.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \custom_bitmanip..
+
+3.14.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module custom_bitmanip.
+
+3.14.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.15. Executing MEMORY pass.
+
+3.15.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+3.15.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+3.15.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+3.15.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+3.15.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+3.15.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \custom_bitmanip..
+
+3.15.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+3.15.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+3.15.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \custom_bitmanip..
+
+3.15.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+3.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \custom_bitmanip..
+
+3.17. Executing OPT pass (performing simple optimizations).
+
+3.17.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module custom_bitmanip.
+
+3.17.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\custom_bitmanip'.
+Computing hashes of 22 cells of `\custom_bitmanip'.
+Finding duplicate cells in `\custom_bitmanip'.
+Removed a total of 0 cells.
+
+3.17.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.17.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \custom_bitmanip..
+
+3.17.5. Finished fast OPT passes.
+
+3.18. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+3.19. Executing OPT pass (performing simple optimizations).
+
+3.19.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module custom_bitmanip.
+
+3.19.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\custom_bitmanip'.
+Computing hashes of 22 cells of `\custom_bitmanip'.
+Finding duplicate cells in `\custom_bitmanip'.
+Removed a total of 0 cells.
+
+3.19.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \custom_bitmanip..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~13 debug messages>
+
+3.19.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \custom_bitmanip.
+Performed a total of 0 changes.
+
+3.19.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\custom_bitmanip'.
+Computing hashes of 22 cells of `\custom_bitmanip'.
+Finding duplicate cells in `\custom_bitmanip'.
+Removed a total of 0 cells.
+
+3.19.6. Executing OPT_SHARE pass.
+
+3.19.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.19.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \custom_bitmanip..
+
+3.19.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module custom_bitmanip.
+
+3.19.10. Finished fast OPT passes. (There is nothing left to do.)
+
+3.20. Executing TECHMAP pass (map to technology primitives).
+
+3.20.1. Executing Verilog-2005 frontend: /usr/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/usr/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+3.20.2. Continuing TECHMAP pass.
+Using extmapper maccmap for cells of type $macc_v2.
+  add \data_in [0] (1 bits, unsigned)
+  add \data_in [16] (1 bits, unsigned)
+  add \data_in [8] (1 bits, unsigned)
+  add \data_in [4] (1 bits, unsigned)
+  add \data_in [2] (1 bits, unsigned)
+  add \data_in [1] (1 bits, unsigned)
+  add \data_in [24] (1 bits, unsigned)
+  add \data_in [20] (1 bits, unsigned)
+  add \data_in [18] (1 bits, unsigned)
+  add \data_in [17] (1 bits, unsigned)
+  add \data_in [12] (1 bits, unsigned)
+  add \data_in [10] (1 bits, unsigned)
+  add \data_in [9] (1 bits, unsigned)
+  add \data_in [6] (1 bits, unsigned)
+  add \data_in [5] (1 bits, unsigned)
+  add \data_in [3] (1 bits, unsigned)
+  add \data_in [28] (1 bits, unsigned)
+  add \data_in [26] (1 bits, unsigned)
+  add \data_in [25] (1 bits, unsigned)
+  add \data_in [22] (1 bits, unsigned)
+  add \data_in [21] (1 bits, unsigned)
+  add \data_in [19] (1 bits, unsigned)
+  add \data_in [14] (1 bits, unsigned)
+  add \data_in [13] (1 bits, unsigned)
+  add \data_in [11] (1 bits, unsigned)
+  add \data_in [7] (1 bits, unsigned)
+  add \data_in [30] (1 bits, unsigned)
+  add \data_in [29] (1 bits, unsigned)
+  add \data_in [27] (1 bits, unsigned)
+  add \data_in [23] (1 bits, unsigned)
+  add \data_in [15] (1 bits, unsigned)
+  add \data_in [31] (1 bits, unsigned)
+  packed 15 (15) bits / 15 words into adder tree
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $eq.
+Using extmapper simplemap for cells of type $pmux.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000001 for cells of type $fa.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000010 for cells of type $fa.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000011 for cells of type $fa.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000100 for cells of type $fa.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000101 for cells of type $fa.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000110 for cells of type $fa.
+Using template $paramod$00298f3f8094950cb9a5ff2fda48d0d8bde8806c\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $xor.
+Using extmapper simplemap for cells of type $and.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000110 for cells of type $lcu.
+Using extmapper simplemap for cells of type $pos.
+No more expansions possible.
+<suppressed ~418 debug messages>
+
+3.21. Executing OPT pass (performing simple optimizations).
+
+3.21.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module custom_bitmanip.
+<suppressed ~153 debug messages>
+
+3.21.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\custom_bitmanip'.
+Computing hashes of 316 cells of `\custom_bitmanip'.
+Finding duplicate cells in `\custom_bitmanip'.
+Computing hashes of 307 cells of `\custom_bitmanip'.
+Finding duplicate cells in `\custom_bitmanip'.
+Computing hashes of 303 cells of `\custom_bitmanip'.
+Finding duplicate cells in `\custom_bitmanip'.
+Computing hashes of 301 cells of `\custom_bitmanip'.
+Finding duplicate cells in `\custom_bitmanip'.
+Computing hashes of 300 cells of `\custom_bitmanip'.
+Finding duplicate cells in `\custom_bitmanip'.
+<suppressed ~48 debug messages>
+Removed a total of 16 cells.
+
+3.21.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.21.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \custom_bitmanip..
+Removed 9 unused cells and 206 unused wires.
+<suppressed ~10 debug messages>
+
+3.21.5. Finished fast OPT passes.
+
+3.22. Executing ABC pass (technology mapping using ABC).
+
+3.22.1. Extracting gate netlist of module `\custom_bitmanip' to `<abc-temp-dir>/input.blif'..
+
+3.22.1.1. Executed ABC.
+Extracted 291 gates and 327 wires to a netlist network with 35 inputs and 6 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+3.22.1.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:       56
+ABC RESULTS:            ANDNOT cells:       14
+ABC RESULTS:               MUX cells:       32
+ABC RESULTS:              NAND cells:      100
+ABC RESULTS:               NOR cells:       17
+ABC RESULTS:               NOT cells:        1
+ABC RESULTS:                OR cells:       23
+ABC RESULTS:             ORNOT cells:        4
+ABC RESULTS:              XNOR cells:       19
+ABC RESULTS:               XOR cells:       34
+ABC RESULTS:        internal signals:      286
+ABC RESULTS:           input signals:       35
+ABC RESULTS:          output signals:        6
+Removing temp directory.
+Removing global temp directory.
+
+3.23. Executing OPT pass (performing simple optimizations).
+
+3.23.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module custom_bitmanip.
+
+3.23.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\custom_bitmanip'.
+Computing hashes of 300 cells of `\custom_bitmanip'.
+Finding duplicate cells in `\custom_bitmanip'.
+Removed a total of 0 cells.
+
+3.23.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.23.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \custom_bitmanip..
+Removed 0 unused cells and 178 unused wires.
+<suppressed ~9 debug messages>
+
+3.23.5. Finished fast OPT passes.
+
+3.24. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `custom_bitmanip'. Setting top module to custom_bitmanip.
+
+3.24.1. Analyzing design hierarchy..
+Top module:  \custom_bitmanip
+
+3.24.2. Analyzing design hierarchy..
+Top module:  \custom_bitmanip
+Removed 0 unused modules.
+
+3.25. Printing statistics.
+
+=== custom_bitmanip ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      298 wires
+      393 wire bits
+        4 public wires
+       99 public wire bits
+        3 ports
+       67 port bits
+      300 cells
+       14   $_ANDNOT_
+       56   $_AND_
+       32   $_MUX_
+      100   $_NAND_
+       17   $_NOR_
+        1   $_NOT_
+        4   $_ORNOT_
+       23   $_OR_
+       19   $_XNOR_
+       34   $_XOR_
+
+3.26. Executing CHECK pass (checking for obvious problems).
+Checking module custom_bitmanip...
+Found and reported 0 problems.
+
+4. Executing ABC pass (technology mapping using ABC).
+
+4.1. Extracting gate netlist of module `\custom_bitmanip' to `<abc-temp-dir>/input.blif'..
+
+4.1.1. Executed ABC.
+Extracted 300 gates and 335 wires to a netlist network with 35 inputs and 6 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+4.1.2. Re-integrating ABC results.
+ABC RESULTS:              NAND cells:      293
+ABC RESULTS:               NOR cells:      228
+ABC RESULTS:               NOT cells:       86
+ABC RESULTS:        internal signals:      294
+ABC RESULTS:           input signals:       35
+ABC RESULTS:          output signals:        6
+Removing temp directory.
+Removing global temp directory.
+
+5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \custom_bitmanip..
+Removed 0 unused cells and 335 unused wires.
+<suppressed ~1 debug messages>
+
+6. Printing statistics.
+
+=== custom_bitmanip ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      605 wires
+      700 wire bits
+        4 public wires
+       99 public wire bits
+        3 ports
+       67 port bits
+      607 cells
+      293   $_NAND_
+      228   $_NOR_
+       86   $_NOT_
+
+7. Executing LTP pass (find longest path).
+
+Longest topological path in custom_bitmanip (length=36):
+    0: \data_in [0]
+    1: $abc$1050$new_n277 (via $abc$1050$auto$blifparse.cc:397:parse_blif$1286)
+    2: $abc$1050$new_n278 (via $abc$1050$auto$blifparse.cc:397:parse_blif$1287)
+    3: $abc$1050$new_n280 (via $abc$1050$auto$blifparse.cc:397:parse_blif$1289)
+    4: $abc$1050$new_n284 (via $abc$1050$auto$blifparse.cc:397:parse_blif$1293)
+    5: $abc$1050$new_n286 (via $abc$1050$auto$blifparse.cc:397:parse_blif$1295)
+    6: $abc$1050$new_n290 (via $abc$1050$auto$blifparse.cc:397:parse_blif$1299)
+    7: $abc$1050$new_n292 (via $abc$1050$auto$blifparse.cc:397:parse_blif$1301)
+    8: $abc$1050$new_n296 (via $abc$1050$auto$blifparse.cc:397:parse_blif$1305)
+    9: $abc$1050$new_n298 (via $abc$1050$auto$blifparse.cc:397:parse_blif$1307)
+   10: $abc$1050$new_n302 (via $abc$1050$auto$blifparse.cc:397:parse_blif$1311)
+   11: $abc$1050$new_n304 (via $abc$1050$auto$blifparse.cc:397:parse_blif$1313)
+   12: $abc$1050$new_n328 (via $abc$1050$auto$blifparse.cc:397:parse_blif$1337)
+   13: $abc$1050$new_n330 (via $abc$1050$auto$blifparse.cc:397:parse_blif$1339)
+   14: $abc$1050$new_n334 (via $abc$1050$auto$blifparse.cc:397:parse_blif$1343)
+   15: $abc$1050$new_n336 (via $abc$1050$auto$blifparse.cc:397:parse_blif$1345)
+   16: $abc$1050$new_n340 (via $abc$1050$auto$blifparse.cc:397:parse_blif$1349)
+   17: $abc$1050$new_n342 (via $abc$1050$auto$blifparse.cc:397:parse_blif$1351)
+   18: $abc$1050$new_n346 (via $abc$1050$auto$blifparse.cc:397:parse_blif$1355)
+   19: $abc$1050$new_n348 (via $abc$1050$auto$blifparse.cc:397:parse_blif$1357)
+   20: $abc$1050$new_n505 (via $abc$1050$auto$blifparse.cc:397:parse_blif$1514)
+   21: $abc$1050$new_n507 (via $abc$1050$auto$blifparse.cc:397:parse_blif$1516)
+   22: $abc$1050$new_n511 (via $abc$1050$auto$blifparse.cc:397:parse_blif$1520)
+   23: $abc$1050$new_n513 (via $abc$1050$auto$blifparse.cc:397:parse_blif$1522)
+   24: $abc$1050$new_n514 (via $abc$1050$auto$blifparse.cc:397:parse_blif$1523)
+   25: $abc$1050$new_n516 (via $abc$1050$auto$blifparse.cc:397:parse_blif$1525)
+   26: $abc$1050$new_n527 (via $abc$1050$auto$blifparse.cc:397:parse_blif$1536)
+   27: $abc$1050$new_n528 (via $abc$1050$auto$blifparse.cc:397:parse_blif$1537)
+   28: $abc$1050$new_n529 (via $abc$1050$auto$blifparse.cc:397:parse_blif$1538)
+   29: $abc$1050$new_n530 (via $abc$1050$auto$blifparse.cc:397:parse_blif$1539)
+   30: $abc$1050$new_n533 (via $abc$1050$auto$blifparse.cc:397:parse_blif$1542)
+   31: $abc$1050$new_n534 (via $abc$1050$auto$blifparse.cc:397:parse_blif$1543)
+   32: $abc$1050$new_n547 (via $abc$1050$auto$blifparse.cc:397:parse_blif$1556)
+   33: $abc$1050$new_n550 (via $abc$1050$auto$blifparse.cc:397:parse_blif$1559)
+   34: $abc$1050$new_n555 (via $abc$1050$auto$blifparse.cc:397:parse_blif$1564)
+   35: $abc$1050$new_n556 (via $abc$1050$auto$blifparse.cc:397:parse_blif$1565)
+   36: \result [4] (via $abc$1050$auto$blifparse.cc:397:parse_blif$1566)
+
+End of script. Logfile hash: c90ccde0e4, time: 0.18s, user: 0.04s, system: 0.00s, MEM: 17.79 MB peak
+Yosys 0.67+post (git sha1 22c15a7ecd53437f18f67c72572bd693f78357ca, GNU /usr/bin/g++ 16.1.1)
+Time spent: 82% 2x abc (0 sec), 4% 3x read_verilog (0 sec), ...

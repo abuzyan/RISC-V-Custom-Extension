@@ -1,0 +1,39 @@
+WARNING: processor/rv32i_soc.v:25: $readmemh(results/prog_custom.hex): Not enough words in the file for the requested range [0:255].
+WARNING: processor/rv32i_soc.v:25: $readmemh(results/prog_sw.hex): Not enough words in the file for the requested range [0:255].
+VCD info: dumpfile results/rv32i_benchmark.vcd opened for output.
+===================================================================
+  RV32I PROCESSOR VERIFICATION: SOFTWARE vs CUSTOM BIT-MANIP ISA   
+===================================================================
+  Input       | Op   | Expected | SW RV32I | Custom HW | Status
+--------------+------+----------+----------+-----------+-----------
+  0x00000000  | PCNT |        0 |        0 |         0 | PASS
+  0x00000000  | CLZ  |       32 |       32 |        32 | PASS
+  0x00000000  | CTZ  |       32 |       32 |        32 | PASS
+  0x00000001  | PCNT |        1 |        1 |         1 | PASS
+  0x00000001  | CLZ  |       31 |       31 |        31 | PASS
+  0x00000001  | CTZ  |        0 |        0 |         0 | PASS
+  0x0000000f  | PCNT |        4 |        4 |         4 | PASS
+  0x0000000f  | CLZ  |       28 |       28 |        28 | PASS
+  0x0000000f  | CTZ  |        0 |        0 |         0 | PASS
+  0x00000028  | PCNT |        2 |        2 |         2 | PASS
+  0x00000028  | CLZ  |       26 |       26 |        26 | PASS
+  0x00000028  | CTZ  |        3 |        3 |         3 | PASS
+  0x000000ff  | PCNT |        8 |        8 |         8 | PASS
+  0x000000ff  | CLZ  |       24 |       24 |        24 | PASS
+  0x000000ff  | CTZ  |        0 |        0 |         0 | PASS
+  0x80000000  | PCNT |        1 |        1 |         1 | PASS
+  0x80000000  | CLZ  |        0 |        0 |         0 | PASS
+  0x80000000  | CTZ  |       31 |       31 |        31 | PASS
+  0xffffffff  | PCNT |       32 |       32 |        32 | PASS
+  0xffffffff  | CLZ  |        0 |        0 |         0 | PASS
+  0xffffffff  | CTZ  |        0 |        0 |         0 | PASS
+  0xaaaaaaaa  | PCNT |       16 |       16 |        16 | PASS
+  0xaaaaaaaa  | CLZ  |        0 |        0 |         0 | PASS
+  0xaaaaaaaa  | CTZ  |        1 |        1 |         1 | PASS
+===================================================================
+  VERIFICATION SUMMARY : 24 PASSED, 0 FAILED
+  SW RV32I CYCLES      : 1670 cycles
+  CUSTOM ISA CYCLES    : 65 cycles
+  END-TO-END SPEEDUP   : 25.69x (96.11% cycle reduction)
+===================================================================
+tb/tb_rv32i_benchmark.v:129: $finish called at 16725000 (1ps)
