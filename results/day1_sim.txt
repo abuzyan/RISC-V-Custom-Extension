@@ -1,0 +1,39 @@
+iverilog -g2012 -Wall -o results/custom_sim rtl/custom_bitmanip.v tb/tb_custom_bitmanip.v
+vvp results/custom_sim
+VCD info: dumpfile results/custom_bitmanip.vcd opened for output.
+======================================================
+  RISC-V CUSTOM BIT-MANIPULATION VERIFICATION SUITE   
+======================================================
+PASS | Input=0x00000000 | funct3=000 | Result=0
+PASS | Input=0x00000000 | funct3=001 | Result=32
+PASS | Input=0x00000000 | funct3=010 | Result=32
+PASS | Input=0x00000001 | funct3=000 | Result=1
+PASS | Input=0x00000001 | funct3=001 | Result=31
+PASS | Input=0x00000001 | funct3=010 | Result=0
+PASS | Input=0x0000000f | funct3=000 | Result=4
+PASS | Input=0x0000000f | funct3=001 | Result=28
+PASS | Input=0x0000000f | funct3=010 | Result=0
+PASS | Input=0x00000028 | funct3=000 | Result=2
+PASS | Input=0x00000028 | funct3=001 | Result=26
+PASS | Input=0x00000028 | funct3=010 | Result=3
+PASS | Input=0x000000ff | funct3=000 | Result=8
+PASS | Input=0x000000ff | funct3=001 | Result=24
+PASS | Input=0x000000ff | funct3=010 | Result=0
+PASS | Input=0x80000000 | funct3=000 | Result=1
+PASS | Input=0x80000000 | funct3=001 | Result=0
+PASS | Input=0x80000000 | funct3=010 | Result=31
+PASS | Input=0xffffffff | funct3=000 | Result=32
+PASS | Input=0xffffffff | funct3=001 | Result=0
+PASS | Input=0xffffffff | funct3=010 | Result=0
+PASS | Input=0xaaaaaaaa | funct3=000 | Result=16
+PASS | Input=0xaaaaaaaa | funct3=001 | Result=0
+PASS | Input=0xaaaaaaaa | funct3=010 | Result=1
+PASS | Input=0x55555555 | funct3=000 | Result=16
+PASS | Input=0x55555555 | funct3=001 | Result=1
+PASS | Input=0x55555555 | funct3=010 | Result=0
+PASS | Input=0xdeadbeef | funct3=011 | Result=0
+PASS | Input=0xdeadbeef | funct3=111 | Result=0
+======================================================
+  SUMMARY: 425 PASSED, 0 FAILED
+======================================================
+tb/tb_custom_bitmanip.v:137: $finish called at 4250000 (1ps)

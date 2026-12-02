@@ -90016,6 +90016,6 @@ Longest topological path in rv32i_core (length=1533):
  1533: $abc$28068$new_n13727 (via $abc$28068$auto$blifparse.cc:397:parse_blif$39617)
 
 Warnings: 1455 unique messages, 85970 total
-End of script. Logfile hash: b6467be75f, time: 2.81s, user: 0.85s, system: 0.13s, MEM: 51.86 MB peak
+End of script. Logfile hash: b6467be75f, time: 2.86s, user: 0.95s, system: 0.14s, MEM: 51.75 MB peak
 Yosys 0.67+post (git sha1 22c15a7ecd53437f18f67c72572bd693f78357ca, GNU /usr/bin/g++ 16.1.1)
-Time spent: 69% 2x abc (1 sec), 10% 1x ltp (0 sec), ...
+Time spent: 67% 2x abc (1 sec), 11% 1x ltp (0 sec), ...
